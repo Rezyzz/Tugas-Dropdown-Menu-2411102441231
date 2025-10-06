@@ -1,0 +1,19 @@
+body{
+    background:url(https://deorchids.com/wp-content/uploads/2023/06/Anggrek-Hitam-Papua-Kebanggaan-Papua-yang-Perlu-Dilindungi.jpg.webp) no-repeat;
+    font-family: Georgia;
+    background-size: cover;
+}
+h1{
+    background-color: purple;
+    text-align: center;
+    color: white;
+}
+h2{
+    color: red;
+    font-size: 25px;
+}
+p{
+    margin-left: 50px;
+    color: rgb(255, 251, 0);
+    font-size: 24px;
+}
